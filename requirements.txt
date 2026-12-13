@@ -1,0 +1,22 @@
+numpy
+pandas
+pyarrow
+duckdb
+scikit-learn
+joblib
+requests
+matplotlib
+pytest
+croniter
+beautifulsoup4
+pypdf
+python-docx
+reportlab
+pillow
+wordllama
+hnswlib
+boto3
+moto[server]
+pyspark
+openai
+# apache-airflow is needed for chapters 6 and 7 (install it on its own: pip install apache-airflow)
