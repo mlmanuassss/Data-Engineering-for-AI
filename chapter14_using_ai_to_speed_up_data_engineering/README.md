@@ -1,5 +1,7 @@
 # Chapter 14: Using AI to Speed Up Data Engineering
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MLManuals/Data-Engineering-for-AI/blob/main/chapter14_using_ai_to_speed_up_data_engineering/notebook.ipynb)
+
 Part 4: Data for AI
 
 The code cells of Chapter 14 of *Data Engineering for AI*, in the order of the chapter.

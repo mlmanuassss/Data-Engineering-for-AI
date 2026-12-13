@@ -1,5 +1,7 @@
 # Chapter 7: Data Quality as Automated Tests
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MLManuals/Data-Engineering-for-AI/blob/main/chapter07_data_quality_as_tests/notebook.ipynb)
+
 Part 2: Building Pipelines
 
 The code cells of Chapter 7 of *Data Engineering for AI*, in the order of the chapter.

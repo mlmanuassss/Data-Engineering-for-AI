@@ -1,5 +1,7 @@
 # Chapter 2: Files and Formats That Scale
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MLManuals/Data-Engineering-for-AI/blob/main/chapter02_files_and_formats_that_scale/notebook.ipynb)
+
 Part 1: How Data Moves
 
 The code cells of Chapter 2 of *Data Engineering for AI*, in the order of the chapter.

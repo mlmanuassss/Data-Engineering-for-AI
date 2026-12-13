@@ -1,5 +1,7 @@
 # Chapter 12: Document Pipelines for RAG
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MLManuals/Data-Engineering-for-AI/blob/main/chapter12_document_pipelines_for_rag/notebook.ipynb)
+
 Part 4: Data for AI
 
 The code cells of Chapter 12 of *Data Engineering for AI*, in the order of the chapter.

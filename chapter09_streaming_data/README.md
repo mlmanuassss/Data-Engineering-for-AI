@@ -1,5 +1,7 @@
 # Chapter 9: Streaming Data
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MLManuals/Data-Engineering-for-AI/blob/main/chapter09_streaming_data/notebook.ipynb)
+
 Part 3: Working at Scale
 
 The code cells of Chapter 9 of *Data Engineering for AI*, in the order of the chapter.

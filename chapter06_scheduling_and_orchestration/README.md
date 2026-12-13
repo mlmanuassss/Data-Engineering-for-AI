@@ -1,5 +1,7 @@
 # Chapter 6: Scheduling and Orchestration
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MLManuals/Data-Engineering-for-AI/blob/main/chapter06_scheduling_and_orchestration/notebook.ipynb)
+
 Part 2: Building Pipelines
 
 The code cells of Chapter 6 of *Data Engineering for AI*, in the order of the chapter.

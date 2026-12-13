@@ -1,5 +1,7 @@
 # Chapter 13: Embedding and Vector Pipelines
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MLManuals/Data-Engineering-for-AI/blob/main/chapter13_embedding_and_vector_pipelines/notebook.ipynb)
+
 Part 4: Data for AI
 
 The code cells of Chapter 13 of *Data Engineering for AI*, in the order of the chapter.

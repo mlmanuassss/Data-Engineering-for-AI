@@ -1,5 +1,7 @@
 # Chapter 4: Your First Pipeline: Extract, Transform, Load
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MLManuals/Data-Engineering-for-AI/blob/main/chapter04_your_first_pipeline_etl/notebook.ipynb)
+
 Part 2: Building Pipelines
 
 The code cells of Chapter 4 of *Data Engineering for AI*, in the order of the chapter.
